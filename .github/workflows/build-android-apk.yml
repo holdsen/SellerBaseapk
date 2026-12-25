@@ -5,7 +5,7 @@ on:
 
 env:
   # ВСТАВЬ СЮДА СВОЮ ССЫЛКУ НА /app ИЗ CLOUDFLARE WORKER:
-  APP_URL: "https://weathered-math-2425.workers.dev/app"
+  APP_URL: "https://weathered-math-2425.ponciksaternik.workers.dev/app"
   APP_NAME: "База продавцов"
   PKG_NAME: "com.sellerbase.app"
 
